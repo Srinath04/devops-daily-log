@@ -1,0 +1,1 @@
+- Fixing the CORS issue based on function and behaviour. 
