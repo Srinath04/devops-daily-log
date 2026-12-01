@@ -1,0 +1,1 @@
+- Continue working with CORS issue based on oucome and behaviour. 
