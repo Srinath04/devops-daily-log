@@ -1,1 +1,1 @@
-- Continue working with CORS issue based on oucome and behaviour. 
+- Fix integeration issue verify function and sync. 

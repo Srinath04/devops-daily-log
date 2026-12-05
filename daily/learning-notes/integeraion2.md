@@ -1,0 +1,1 @@
+- Fix integeration issue verify function and sync. 
