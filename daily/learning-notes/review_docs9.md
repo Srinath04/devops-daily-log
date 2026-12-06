@@ -1,1 +1,1 @@
-- No Hands on today, review and align docs. 
+- No Hands on today, edit slides and spreadsheets. 
