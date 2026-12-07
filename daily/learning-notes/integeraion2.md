@@ -1,1 +1,1 @@
-- Fix integeration issue verify function and sync. 
+- Fix integeration issue and continue with bidirectional connectivity. 
