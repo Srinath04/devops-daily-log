@@ -1,1 +1,1 @@
-- No Hands on today, aligned ref_doc_sheets. 
+- No Hands on today, aligned internal docs. 
